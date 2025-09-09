@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas</title>
+    <link rel="stylesheet" type="text/css" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Formulario</h1>
+        <form action="recibirDatos.php" method="POST">
+            <label for="nombre">Nombre: </label> 
+            <input type="text" class="form-control col-12 mt-3" name="nombre" id="nombre"><!--mt= margin-top (establece un espacio entre los datos)-->
+
+            <label class="mt-5">Edad: </label>
+            <input type="text" class="form-control col-12 mt-3" name="edad" id="edad"> 
+
+            <buttonv type="submit" class="btn btn-primary col-12">Guardar</button>
+        </form>
+    </div>
+
+    <a href="../Index.html">Regresar al Index</a> <br />
+    <a href="../HTML/WSU-HTML-Cheat-Sheet.pdf">HTML</a>
+</body>
+</html>
